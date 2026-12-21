@@ -26,9 +26,7 @@ const stock = [
   { name: 'Range Rover Evoque', price: 'Price on request', image: '/media/rangerover-s1-1-550x330.jpg' },
   { name: 'VW Golf 5', price: 'R 46,500', image: '/media/gti-s1-1-550x330.jpg' },
   { name: '2002 Corolla', price: 'R 18,500' },
-  { name: 'Ford Focus 1.6 TDCi', price: 'R 35,000', image: '/wp-content/uploads/2017/11/ford-focus-1-550x330.jpg' },
-  { name: 'Toyota Tazz', price: null, image: '/media/tazz-s1-1-550x330.jpg' },
-  { name: 'Nissan Juke', price: null, image: '/media/juke-s1-3-550x330.jpg' }
+  { name: 'Ford Focus 1.6 TDCi', price: 'R 35,000', image: '/wp-content/uploads/2017/11/ford-focus-1-550x330.jpg' }
 ];
 
 function escapeHtml(value) {
