@@ -103,7 +103,7 @@ if (detail) {
       '<div class="actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="' + whatsappUrl(vehicle, 'Please send me more photos and the full details for this vehicle.') +
       '">Enquire on WhatsApp</a><a class="btn outline" href="tel:+27833731455">Call MDALA MOTORS</a></div>' +
       '<div class="notice">Vehicle specifications, condition and availability must be confirmed directly with MDALA MOTORS.</div>' +
-      '<a class="back-link" href="../cars/">← Back to all vehicles</a></div></div>';
+      '<a class="back-link" href="cars/">← Back to all vehicles</a></div></div>';
     detail.querySelectorAll('.gallery-thumb').forEach((button) => {
       button.addEventListener('click', () => {
         const main = detail.querySelector('#main-vehicle-image');
